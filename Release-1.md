@@ -22,4 +22,10 @@
 
 - Registro de entrada no laboratório (MyDenox)
 
+#RF07 Armazenar registro de autenticação dos usuários presentes no laboratório.
+
+- Registrar dados do Parser
+
+- Reset do registro de presença
+
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
