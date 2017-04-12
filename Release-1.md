@@ -10,5 +10,4 @@
 
 - Alterar os dados referentes ao laboratório pelo qual o ator é responsável
 
-# RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 
