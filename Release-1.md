@@ -1,13 +1,25 @@
-# RF01
+## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
 
-## O sistema deve manter o registro de usuários do sistema Issues Monitoring.
+- Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)
 
-- Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring
+- Realizar Login para acessar o Sistema Issues Monitoring (Web)
 
-- Realizar Login para acessar o Sistema Issues Monitoring
+- Autenticação do usuário (Servidor)
 
-## O sistema deve manter os dados de laboratório.
+- Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)
 
-- Alterar os dados referentes ao laboratório pelo qual o ator é responsável
+- Manter registro de usuários do Issues Monitoring (Servidor)
 
+- Falha na comunicação com o repositório (Servidor)
 
+## RF11 O sistema deve manter os dados de laboratório.
+
+- Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)
+
+## RF01 O sistema deve permitir a autenticação dos usuários presentes no laboratório através de digitais.
+
+- Parser lê email (MyDenox)
+
+- Registro de entrada no laboratório (MyDenox)
+
+## RF09 O sistema deve manter o registro de usuários do laboratório.
