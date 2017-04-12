@@ -1,3 +1,10 @@
+
+## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
+- Conectar sensores no Arduino
+- Ler as medidas do sensor
+- Definir quantidade de medidas para calculo da media
+- Calcular media das medidas
+
 ## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
 
 - Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)
