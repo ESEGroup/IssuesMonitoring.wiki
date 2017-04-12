@@ -24,8 +24,8 @@
 
 ## RF07 O sistema deve armazenar registro de autenticação dos usuários presentes no laboratório.
 
-- Registrar dados do Parser
+- Registrar dados do Parser no banco de dados (Servidor)
 
-- Reset do registro de presença
+- Reset do registro de presença ao final do dia (Servidor)
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
