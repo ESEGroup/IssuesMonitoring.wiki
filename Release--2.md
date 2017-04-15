@@ -14,6 +14,8 @@
 
 - [Identificar anomalias e notificar usuários (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/15)
 
+- [Solicitar encerramento dos serviços de um computador em caso de não conformidade com zona de conforto por 5 minutos] (https://github.com/ESEGroup/IssuesMonitoring/issues/29)
+
 ## RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
 
 - [Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)
