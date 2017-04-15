@@ -26,6 +26,8 @@
 
 - [Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/3)
 
+- [Notificar responsável do laboratório sobre um novo cadastro e armazena no repositório](https://github.com/ESEGroup/IssuesMonitoring/issues/28)
+
 - [Realizar Login para acessar o Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/5)
 
 - [Autenticação do usuário (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/9)
