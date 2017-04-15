@@ -18,6 +18,12 @@
 
 - [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
 
+## RF04 O sistema deve gerar gráficos referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
+
+- [Analisar graficamente os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/19)
+
+- [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
+
 ## RF07 O sistema deve armazenar registro de autenticação dos usuários presentes no laboratório.
 
 - Registrar dados do Parser no banco de dados (Servidor)
