@@ -13,7 +13,7 @@
 
 - [Autenticação do usuário (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/9)
 
-- [Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)] (https://github.com/ESEGroup/IssuesMonitoring/issues/10)
+- [Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/10)
 
 - [Manter registro no repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 
