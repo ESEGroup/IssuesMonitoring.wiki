@@ -7,9 +7,9 @@
 
 ## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
 
-- Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)
+- [Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/3)
 
-- Realizar Login para acessar o Sistema Issues Monitoring (Web)
+- [Realizar Login para acessar o Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/5)
 
 - Autenticação do usuário (Servidor)
 
