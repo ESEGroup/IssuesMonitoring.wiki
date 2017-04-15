@@ -1,14 +1,18 @@
 ## RF06 O sistema deve permitir a autenticação dos usuários presentes no laboratório através de digitais.
 
-- Parser lê email (MyDenox)
+- [Parser lê email, amarzenando evento no servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/20)
 
-- Registro de entrada no laboratório (MyDenox)
+- [Parser obtém intervalo de análise dos e-mails (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/21)
+
+- [Falha de comunicação com o Servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/22)
+
+- [Registro de entrada/saída no laboratório (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/23)
 
 ## RF07 O sistema deve armazenar registro de autenticação dos usuários presentes no laboratório.
 
-- Registrar dados do Parser no banco de dados (Servidor)
+- [Registrar dados do Parser no banco de dados (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/1)
 
-- Reset do registro de presença ao final do dia (Servidor)
+- [Reset do registro de presença ao final do dia (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/8)
 
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - Conectar sensores no Arduino
