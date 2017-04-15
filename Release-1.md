@@ -1,9 +1,30 @@
+## RF01 O sistema deve permitir a autenticação dos usuários presentes no laboratório através de digitais.
+
+- Parser lê email (MyDenox)
+
+- Registro de entrada no laboratório (MyDenox)
+
+## RF02 O sistema deve notificar por e-mail os usuários autenticados no laboratório caso as condições de ambiente não estejam de acordo com a zona de conforto.
+
+- [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
+
+- [Alteração dos valores da zona de conforto (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/16)
+
+- [Identificar anomalias e notificar usuários (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/15)
+
+## RF07 O sistema deve armazenar registro de autenticação dos usuários presentes no laboratório.
+
+- Registrar dados do Parser no banco de dados (Servidor)
+
+- Reset do registro de presença ao final do dia (Servidor)
 
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - Conectar sensores no Arduino
 - Ler as medidas do sensor
 - Definir quantidade de medidas para calculo da media
 - Calcular media das medidas
+
+## RF09 O sistema deve manter o registro de usuários do laboratório.
 
 ## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
 
@@ -15,7 +36,7 @@
 
 - [Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/10)
 
-- [Manter registro no repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
+- [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 
 - [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
 
@@ -24,17 +45,3 @@
 - [Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/14)
 
 - [Manter dados do laboratório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/13)
-
-## RF01 O sistema deve permitir a autenticação dos usuários presentes no laboratório através de digitais.
-
-- Parser lê email (MyDenox)
-
-- Registro de entrada no laboratório (MyDenox)
-
-## RF07 O sistema deve armazenar registro de autenticação dos usuários presentes no laboratório.
-
-- Registrar dados do Parser no banco de dados (Servidor)
-
-- Reset do registro de presença ao final do dia (Servidor)
-
-## RF09 O sistema deve manter o registro de usuários do laboratório.
