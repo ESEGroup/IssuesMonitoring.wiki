@@ -1,3 +1,17 @@
+## RF01 O sistema deve realizar autenticação do usuário no sistema ISSUES Monitoring
+
+- [Sistema obtém informações de login e senha da página web]
+
+- [Sistema verifica se as informações são válidas]
+
+- [Sistema dá as permissões correspondentes ao usuário]
+
+## RF02 O sistema verifica que as informações dadas pelo usuário não são válidas
+
+- [Sistema verifica que as informações de login e senha informadas pela página web não são válidas]
+
+- [Sistema informa à página web que as informações estão incorretas]
+
 ## RF06 O sistema deve permitir a autenticação dos usuários presentes no laboratório através de digitais.
 
 - [Parser lê email, amarzenando evento no servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/20)
