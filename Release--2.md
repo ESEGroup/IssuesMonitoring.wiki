@@ -2,7 +2,7 @@
 
 - [Num intervalo de 5 minutos, o servidor deve checar se há luzes acesas no laboratório](https://github.com/ESEGroup/IssuesMonitoring/issues/24)
 
-- Caso haja luzes acesas, o servidor recupera do repositório se existe algum usuário presente no laboratório
+- [Caso haja luzes acesas, o servidor recupera do repositório se existe algum usuário presente no laboratório](https://github.com/ESEGroup/IssuesMonitoring/issues/25)
 
 - Caso não hava usuários presentes, servidor informa por e-mail ao responsável do laboratório que há luzes acesas
 
