@@ -29,3 +29,7 @@
 ## RF04 O sistema deve armazenar registro de informações do Arduino
 - [Registrar dados do Arduino no banco de dados] (https://github.com/ESEGroup/IssuesMonitoring/issues/26)
 - [Registrar ocorrências notificadas pelo Arduino] (https://github.com/ESEGroup/IssuesMonitoring/issues/27)
+
+## RF05 Tratar falhas dos outros componentes (MyDenox e Arduino)
+- Servidor recebe notificação de falha em componente do sistema
+- Servidor envia e-mail para responsável do laboratório informando falha em componente (qual é o componente) e requisitando que o problema seja resolvido
