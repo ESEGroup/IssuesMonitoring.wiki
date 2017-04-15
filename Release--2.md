@@ -25,3 +25,8 @@
 - [Analisar graficamente os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/19)
 
 - [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
+
+## RF04 Registrar ocorrências notificadas pelo Arduino
+- [Servidor recebe ocorrência do arduino informando falha e tipo de ação que foi tomada]
+- [Servidor envia ACK para arduino]
+- [Servidor armazena no repositório]
