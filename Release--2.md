@@ -26,7 +26,6 @@
 
 - [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
 
-## RF04 Registrar ocorrências notificadas pelo Arduino
-- [Servidor recebe ocorrência do arduino informando falha e tipo de ação que foi tomada]
-- [Servidor envia ACK para arduino]
-- [Servidor armazena no repositório]
+## RF04 O sistema deve armazenar registro de informações do Arduino
+- [Registrar dados do Arduino no banco de dados] (https://github.com/ESEGroup/IssuesMonitoring/issues/26)
+- [Registrar ocorrências notificadas pelo Arduino] (https://github.com/ESEGroup/IssuesMonitoring/issues/27)
