@@ -1,6 +1,6 @@
 ## RF01 O sistema deve solicitar ao responsável pelo laboratório o apagamento das luzes quando não houver usuários presentes
 
-- Num intervalo de 5 minutos, o servidor deve checar se há luzes acesas no laboratório
+- [Num intervalo de 5 minutos, o servidor deve checar se há luzes acesas no laboratório](https://github.com/ESEGroup/IssuesMonitoring/issues/24)
 
 - Caso haja luzes acesas, o servidor recupera do repositório se existe algum usuário presente no laboratório
 
