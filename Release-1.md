@@ -11,17 +11,19 @@
 
 - [Realizar Login para acessar o Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/5)
 
-- Autenticação do usuário (Servidor)
+- [Autenticação do usuário (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/9)
 
-- Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)
+- [Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)] (https://github.com/ESEGroup/IssuesMonitoring/issues/10)
 
-- Manter registro de usuários do Issues Monitoring (Servidor)
+- [Manter registro no repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 
-- Falha na comunicação com o repositório (Servidor)
+- [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
 
 ## RF11 O sistema deve manter os dados de laboratório.
 
-- Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)
+- [Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/14)
+
+- [Manter dados do laboratório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/13)
 
 ## RF01 O sistema deve permitir a autenticação dos usuários presentes no laboratório através de digitais.
 
