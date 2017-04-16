@@ -12,8 +12,7 @@
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - [Conectar sensores no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
 - [Ler as medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/4)
-- Definir quantidade de medidas para cálculo da média (Arduino)
-- Calcular média das medidas (Arduino)
+- [Calcular média aritmética das medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/31)
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
 - [Cadastrar novo usuário do laboratório (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/30)
@@ -35,9 +34,8 @@
 - [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
 
 ## RF13 O sistema deve desligar um computador em caso de emergência.
-- [Conectar relé do computador no Arduino]
-- [Detectar alta temperatura a partir dos dados do sensor]
-- [Criar rotina de monitoramento da temperatura para ativar desligamento da máquina]
+- [Conectar botão de desligamento do computador no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/32)
+- [Criar rotina de monitoramento da temperatura para ativar desligamento da máquina (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/33)
 
 
 
