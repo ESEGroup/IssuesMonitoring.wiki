@@ -33,3 +33,11 @@
 - [Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/14)
 - [Manter dados do laboratório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/13)
 - [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
+
+## RF13 O sistema deve desligar um computador em caso de emergência.
+- [Conectar relé do computador no Arduino]
+- [Detectar alta temperatura a partir dos dados do sensor]
+- [Criar rotina de monitoramento da temperatura para ativar desligamento da máquina]
+
+
+
