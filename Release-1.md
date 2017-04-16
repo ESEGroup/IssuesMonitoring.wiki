@@ -16,6 +16,7 @@
 - Calcular média das medidas (Arduino)
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
+- [Cadastrar novo usuário do laboratório (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/30)
 - [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 - [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
 
