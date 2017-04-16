@@ -1,8 +1,8 @@
 ## RF06 O sistema deve permitir a autenticação dos usuários presentes no laboratório através de digitais.
-- [Parser lê email, amarzenando evento no servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/20)
-- [Parser obtém intervalo de análise dos e-mails (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/21)
-- [Falha de comunicação com o Servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/22)
-- [Registro de entrada/saída no laboratório (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/23)
+- ~~[Parser lê email, amarzenando evento no servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/20)~~
+- ~~[Parser obtém intervalo de análise dos e-mails (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/21)~~
+- ~~[Falha de comunicação com o Servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/22)~~
+- ~~[Registro de entrada/saída no laboratório (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/23)~~
 
 ## RF07 O sistema deve armazenar registro de autenticação dos usuários presentes no laboratório.
 - [Registrar dados do Parser no banco de dados (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/1)
@@ -12,8 +12,8 @@
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - [Conectar sensores no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
 - [Ler as medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/4)
-- Definir quantidade de medidas para cálculo da média
-- Calcular média das medidas
+- Definir quantidade de medidas para cálculo da média (Arduino)
+- Calcular média das medidas (Arduino)
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
 
