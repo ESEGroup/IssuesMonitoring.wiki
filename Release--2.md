@@ -6,7 +6,7 @@
 
 - [Identificar anomalias e notificar usuários (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/15)
 
-- [Solicitar encerramento dos serviços de um computador em caso de não conformidade com zona de conforto por 5 minutos] (https://github.com/ESEGroup/IssuesMonitoring/issues/29)
+- [Solicitar encerramento dos serviços de um computador em caso de não conformidade com zona de conforto por 5 minutos](https://github.com/ESEGroup/IssuesMonitoring/issues/29)
 
 ## RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
 
@@ -30,6 +30,6 @@
 - Servidor envia e-mail para responsável do laboratório informando falha em componente (qual é o componente) e requisitando que o problema seja resolvido
 
 
-##RF06 Envio de mensagem customizada para usuário do sistema (Sistema Web)
+## RF06 Envio de mensagem customizada para usuário do sistema (Sistema Web)
 - Responsável pelo laboratório envia o e-mail do usuário destinatário com o assunto e corpo da mensagem para o - - Servidor, utilizando o Sistema Web
 - Servidor envia um e-mail para o destinatário com o assunto e corpo recebidos
