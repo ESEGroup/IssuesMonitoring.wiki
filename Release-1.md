@@ -14,6 +14,8 @@
 
 - [Reset do registro de presença ao final do dia (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/8)
 
+- [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
+
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - Conectar sensores no Arduino
 - Ler as medidas do sensor
@@ -43,3 +45,5 @@
 - [Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/14)
 
 - [Manter dados do laboratório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/13)
+
+- [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
