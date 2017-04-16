@@ -20,16 +20,7 @@
 
 - [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
 
-## RF04 O sistema deve armazenar registro de informações do Arduino
+## RF07 O sistema deve armazenar registro de informações do Arduino
 - [Registrar dados do Arduino no banco de dados](https://github.com/ESEGroup/IssuesMonitoring/issues/26)
 
 - [Registrar ocorrências notificadas pelo Arduino](https://github.com/ESEGroup/IssuesMonitoring/issues/27)
-
-## RF05 Tratar falhas dos outros componentes (MyDenox e Arduino)
-- Servidor recebe notificação de falha em componente do sistema
-- Servidor envia e-mail para responsável do laboratório informando falha em componente (qual é o componente) e requisitando que o problema seja resolvido
-
-
-## RF06 Envio de mensagem customizada para usuário do sistema (Sistema Web)
-- Responsável pelo laboratório envia o e-mail do usuário destinatário com o assunto e corpo da mensagem para o - - Servidor, utilizando o Sistema Web
-- Servidor envia um e-mail para o destinatário com o assunto e corpo recebidos
