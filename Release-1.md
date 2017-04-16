@@ -11,15 +11,15 @@
 
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - [Conectar sensores no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
-- [Ler as medidas do sensor](https://github.com/ESEGroup/IssuesMonitoring/issues/4)
+- [Ler as medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/4)
 - Definir quantidade de medidas para cálculo da média
-- Calcular media das medidas
+- Calcular média das medidas
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
 
 ## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
 - [Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/3)
-- [Notificar responsável do laboratório sobre um novo cadastro e armazenar no repositório](https://github.com/ESEGroup/IssuesMonitoring/issues/28)
+- [Notificar responsável do laboratório sobre um novo cadastro e armazenar no repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/28)
 - [Realizar Login para acessar o Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/5)
 - [Autenticação do usuário (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/9)
 - [Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/10)
