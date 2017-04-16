@@ -17,9 +17,9 @@
 - [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
 
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
-- Conectar sensores no Arduino
-- Ler as medidas do sensor
-- Definir quantidade de medidas para calculo da media
+- [Conectar sensores no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
+- [Ler as medidas do sensor](https://github.com/ESEGroup/IssuesMonitoring/issues/4)
+- Definir quantidade de medidas para cálculo da média
 - Calcular media das medidas
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
