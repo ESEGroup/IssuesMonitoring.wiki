@@ -18,6 +18,7 @@
 - [Cadastrar novo usuário do laboratório (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/30)
 - [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 - [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
+- [Cadastrar o usuário na plataforma MyDenox (http://https://my.denox.com.br/)]
 
 ## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
 - [Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/3)
