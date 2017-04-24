@@ -16,9 +16,9 @@
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
 - [Cadastrar novo usuário do laboratório (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/30)
+- ~~[Cadastrar o usuário na plataforma](https://github.com/ESEGroup/IssuesMonitoring/issues/34) [MyDenox](http://https://my.denox.com.br/)~~
 - [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 - [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
-- ~~[Cadastrar o usuário na plataforma](https://github.com/ESEGroup/IssuesMonitoring/issues/34) ([MyDenox](http://https://my.denox.com.br/))~~
 
 ## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
 - [Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/3)
@@ -38,7 +38,9 @@
 - [Conectar botão de desligamento do computador no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/32)
 - [Criar rotina de monitoramento da temperatura para ativar desligamento da máquina (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/33)
 
-## RF14 [Estruturação do Banco de Dados](https://github.com/ESEGroup/IssuesMonitoring/issues/35)
+## RF14 [O sistema deve armazenar dados da aplicação](https://github.com/ESEGroup/IssuesMonitoring/issues/35)
+
+## RNF11 O sistema deve garantir a consistência entre as bases de dados do MyDenox e do IssuesMonitoring
 
 
 
