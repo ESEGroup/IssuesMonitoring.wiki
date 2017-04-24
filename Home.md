@@ -6,5 +6,5 @@
 
 ### Responsáveis pelo merge:
 - Merge de um requisito na dev feito pelo responsável do módulo em questão
-(Arduino: Eduardo; Parser: Yago; Servidor: [Marcelo?]; Web: Carlos Eduardo)
+(Arduino: Eduardo; Parser: Paulo; Servidor: Yago; Web: Carlos Eduardo)
 - Merge da dev na master feito pelo responsável do Servidor (por ter mais familiaridade com o código), com auxílio dos responsáveis de cada outro módulo
