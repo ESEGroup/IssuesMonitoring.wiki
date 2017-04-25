@@ -6,4 +6,4 @@
 
 [Arquitetura - Requer Polimail](https://drive.google.com/open?id=0B4_zV5ZRuWngdEVrU0J3ZDZsT28)
 
-[Especificação de Requisitos - Requer Polimail] (https://docs.google.com/a/poli.ufrj.br/document/d/1CpYALmc-6SVdtL9cXeXxrfMXn6W3pjWvTjPh4Z-Fo04/edit?usp=sharing)
+[Especificação de Requisitos - Requer Polimail](https://docs.google.com/a/poli.ufrj.br/document/d/1CpYALmc-6SVdtL9cXeXxrfMXn6W3pjWvTjPh4Z-Fo04/edit?usp=sharing)
