@@ -1,6 +1,6 @@
 ## Documentos e Artefatos
 
-[Diagrama de Classes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaClasses_ISSUES_v1.png)
+[Diagrama de Classes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaClasses_ISSUES.png)
 
 [Diagrama do Banco de Dados](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaBancoDeDados_ISSUES.png)
 
