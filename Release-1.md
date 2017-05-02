@@ -12,7 +12,7 @@
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - [Integrar sensores no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
 - [Ler as medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/4)
-- [Calcular média aritmética das medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/31)
+- ~~[Calcular média aritmética das medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/31)~~
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
 - ~~[Cadastrar novo usuário do laboratório (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/30)~~
@@ -38,7 +38,7 @@
 - [Conectar botão de desligamento do computador no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/32)
 - [Criar rotina de monitoramento da temperatura para ativar desligamento da máquina (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/33)
 
-## RF14 [O sistema deve armazenar dados da aplicação](https://github.com/ESEGroup/IssuesMonitoring/issues/35)
+## RF14 ~~[O sistema deve armazenar dados da aplicação](https://github.com/ESEGroup/IssuesMonitoring/issues/35)~~
 
 ## RNF11 [O sistema deve garantir a consistência entre as bases de dados do MyDenox e do IssuesMonitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/40)
 
