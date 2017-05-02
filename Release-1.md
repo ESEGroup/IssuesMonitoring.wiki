@@ -15,24 +15,24 @@
 - [Calcular média aritmética das medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/31)
 
 ## RF09 O sistema deve manter o registro de usuários do laboratório.
-- [Cadastrar novo usuário do laboratório (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/30)
+- ~~[Cadastrar novo usuário do laboratório (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/30)~~
 - ~~[Cadastrar o usuário na plataforma](https://github.com/ESEGroup/IssuesMonitoring/issues/34) [MyDenox](http://https://my.denox.com.br/)~~
-- [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
-- [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
+- ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
+- ~~[Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)~~
 
 ## RF10 O sistema deve manter o registro de usuários do sistema Issues Monitoring.
-- [Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/3)
-- [Notificar responsável do laboratório sobre um novo cadastro e armazenar no repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/28)
-- [Realizar Login para acessar o Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/5)
-- [Autenticação do usuário (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/9)
-- [Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/10)
-- [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
-- [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
+- ~~[Cadastrar o login e senha para obter acesso ao Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/3)~~
+- ~~[Notificar responsável do laboratório sobre um novo cadastro e armazenar no repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/28)~~
+- ~~[Realizar Login para acessar o Sistema Issues Monitoring (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/5)~~
+- ~~[Autenticação do usuário (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/9)~~
+- ~~[Autenticação de usuário não é válida (conta não existe ou senha não condiz com login informado) (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/10)~~
+- ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
+- ~~[Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)~~
 
 ## RF11 O sistema deve manter os dados de laboratório.
-- [Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/14)
-- [Manter dados do laboratório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/13)
-- [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
+- ~~[Alterar os dados referentes ao laboratório pelo qual o ator é responsável (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/14)~~
+- ~~[Manter dados do laboratório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/13)~~
+- ~~[Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)~~
 
 ## RF13 O sistema deve desligar um computador em caso de emergência.
 - [Conectar botão de desligamento do computador no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/32)
