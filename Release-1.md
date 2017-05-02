@@ -5,9 +5,9 @@
 - ~~[Registro de entrada/saída no laboratório (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/23)~~
 
 ## RF07 O sistema deve armazenar registro de autenticação dos usuários presentes no laboratório.
-- [Registrar dados do Parser no banco de dados (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/1)
-- [Reset do registro de presença ao final do dia (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/8)
-- [Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)
+- ~~[Registrar dados do Parser no banco de dados (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/1)~~
+- ~~[Reset do registro de presença ao final do dia (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/8)~~
+- ~~[Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)~~
 
 ## RF08 - O sistema deve coletar informações acerca das condições de ambiente em períodos de tempo pré-definidos
 - [Integrar sensores no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
