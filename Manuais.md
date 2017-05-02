@@ -6,7 +6,7 @@ Todo novo usuário do laboratório (aluno de IC, Mestrado, Doutorado, Professor)
 - Criar regras para o envio de email de entrada e saída no MyDenox.
 
   - **MODELO**:
-  1. Ação: Notificar pessoas (via email) - Selecionar "Projeto Issues Monitoring". Escrever a mensagem "[evento-user_id-lab]" Ex: [IN-ghor-1]
+  1. Ação: Notificar pessoas (via email) - Selecionar "Projeto Issues Monitoring". Escrever a mensagem "[evento-user_id]" Ex: [IN-ghor]
   2. Quando Aplicar?: Selecionar "Quando uma pessoa registrar acesso" e escolher "Presença/Ausência" e a pessoa, de acordo com a mensagem escolhida na ação.
   3. Renomear a regra de acordo com a ação escolhida (Ex: Entrada ghor) e salvar
 
