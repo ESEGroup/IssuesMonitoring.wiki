@@ -15,3 +15,5 @@
 [Cenários - Arduino](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Cen%C3%A1rios%20-%20Arduino.pdf)
 
 [Cenários - MyDenox/Parser](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Cen%C3%A1rios%20-%20MyDenox_Parser_.pdf)
+
+[Planos de Teste](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/PlanosdeTeste.pdf)
