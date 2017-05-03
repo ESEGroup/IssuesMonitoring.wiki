@@ -1,3 +1,5 @@
+# Utilização do sistema
+- O sistema pode ser acessado através da URL: [http://bit.ly/issues-monitoring](http://bit.ly/issues-monitoring)
 ## Decisões de Branching
 ### Branches
 - Uma branch por requisito (implementação inicial e testes locais)
