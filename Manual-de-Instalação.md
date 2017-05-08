@@ -1,4 +1,6 @@
-# Issues Monitoring - Email Parser
+# Issues Monitoring
+
+## Email Parser
 
    Small and compact Python application which gets unread messages from a Gmail account, parses the tags embedded in them,
 and sends the information to a server. 
@@ -49,3 +51,62 @@ AUTH_TOKEN = ""
 
 ## License
    [AGPL - GNU Affero General Public License](https://raw.githubusercontent.com/ESEGroup/IssuesMonitoring/master/parser/LICENSE)
+
+
+## Server
+
+### Clone the repository
+
+SSH:
+
+`git clone git@github.com:ESEGroup/IssuesMonitoring.git`
+
+HTTPS:
+
+`git clone https://github.com/ESEGroup/IssuesMonitoring.git`
+
+### Install python 3 and virtualenv
+
+Ubuntu:
+
+`sudo apt-get install python3 python3-pip virtualenv`
+
+### Run build script
+
+`python3 build.py`
+
+### Configure server
+
+Edit **config.py**
+
+Necessary changes (empty is not accepted):
+
+- 'token_parser' (also change at parser client)
+
+- 'email_password'
+
+In production:
+
+- 'debug' to False
+
+- 'issues_monitoring' port from 8080 to 80 
+
+## Run server
+
+### Join the virtualenv
+
+`source .env/bin/activate`
+
+**To leave the virtualenv run:**
+
+`deactivate`
+
+### Run server (inside virtualenv)
+
+GNU/Linux:
+
+`bash run`
+
+General:
+
+`env FLASK_APP=issues_monitoring/server.py flask run`
