@@ -1,61 +1,6 @@
 # Issues Monitoring
 
-## Email Parser
-
-   Small and compact Python application which gets unread messages from a Gmail account, parses the tags embedded in them,
-and sends the information to a server. 
-
-   Every set interval of time(defined in *config.py*), the parser will access the target account through **IMAP** 
-and search for any unread emails. 
-It will then parse through those emails to find specific tags related to MyDenox events and store them in a JSON file. After that,
-the parser will try to send the JSON file to the IssuesMonitoring server to be so its information can be stored in the database. 
-If the parser is unable to connect to the server, it will access IMAP once more so it can mark the last read emails as '**unread**'.
-
-
-
-## Getting started
-```
-DEBUG = True
-```
-
-   In production, change `DEBUG` tag to `False`
-
-   After downloading the files, rename *__config.py.example__* to *__config.py__*. In the renamed *__config.py__*, find the following lines:
-
-```
-USERNAME = ""
-PASSWORD = ""
-```
-
-   Fill out the *__USERNAME__* and *__PASSWORD__* fields with the target account's information. Next, find the line
-   
-```
-AUTH_TOKEN = ""
-```
-
-   and fill it with the appropriate authentication token.
-   
-   
-   If you want to create a log file, just set the flag `LOG_FILE` to the desired file path.
-   
-   
-## Versions
-   Additional information of release versions of the parser will be available soon.
-   
-   
-## Technology   
-### Built with: 
- * [Python](https://www.python.org/) - Programming Language
- * [IMAP](https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol) - Internet protocol used for connection with the email account
- * [JSON](http://www.json.org/) - Format used to store parsed information from the emails
-
-## License
-   [AGPL - GNU Affero General Public License](https://raw.githubusercontent.com/ESEGroup/IssuesMonitoring/master/parser/LICENSE)
-
-
-## Server
-
-### Clone the repository
+### Clonar o repositório
 
 SSH:
 
@@ -65,48 +10,91 @@ HTTPS:
 
 `git clone https://github.com/ESEGroup/IssuesMonitoring.git`
 
-### Install python 3 and virtualenv
+### Instalar python 3 e virtualenv
 
 Ubuntu:
 
 `sudo apt-get install python3 python3-pip virtualenv`
 
-### Run build script
+## Parser de E-mail
+
+### Configurar
+
+   Após clonar o repositório, renomeie *__config.py.example__* para *__config.py__*. No *__config.py__* edite:
+
+```
+DEBUG = True
+```
+   Em produção, mude `DEBUG` para `False`
+
+```
+USERNAME = ""
+PASSWORD = ""
+```
+
+   Preencha os campos *__USERNAME__* e *__PASSWORD__* com as informações da conta de e-mail.
+   
+```
+AUTH_TOKEN = ""
+```
+
+   Preencha o token de autenticação do parser com o mesmo valor configurado pelo servidor.
+   
+   
+   Para criar um arquivo de log, basta definir a flag `LOG_FILE` com o caminho desejado.
+
+## Executar
+
+**Entre na pasta `parser`**
+
+Geral:
+`python3 run.py`
+   
+### Technologias 
+ * [Python](https://www.python.org/) - Linguagem de programação
+ * [IMAP](https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol) - Protocolo de internet utilizado para a conexão com o servidor de e-mail.
+ * [JSON](http://www.json.org/) - Padrão de codificação de dados utilizado para armazenar os dados obtidos dos e-mails.
+
+## Servidor
+
+### Instalar
+
+**Entre na pasta `server`**
 
 `python3 build.py`
 
-### Configure server
+### Configurar
 
-Edit **config.py**
+Editar **config.py**
 
-Necessary changes (empty is not accepted):
+Mudanças necessárias (vazio não é aceito):
 
-- 'token_parser' (also change at parser client)
+- 'token_parser' (necessário mudar para o mesmo no client do parser)
 
 - 'email_password'
 
-In production:
+Em produção:
 
-- 'debug' to False
+- 'debug' para False
 
-- 'issues_monitoring' port from 8080 to 80 
+- 'issues_monitoring' port de 8080 para 80 
 
-## Run server
+## Executar
 
-### Join the virtualenv
+### Entrar na virtualenv
 
 `source .env/bin/activate`
 
-**To leave the virtualenv run:**
+**Para sair da virtualenv basta executar:**
 
 `deactivate`
 
-### Run server (inside virtualenv)
+### Executar
 
 GNU/Linux:
 
 `bash run`
 
-General:
+Geral:
 
 `env FLASK_APP=issues_monitoring/server.py flask run`
