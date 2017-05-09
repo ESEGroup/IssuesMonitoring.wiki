@@ -43,11 +43,10 @@ AUTH_TOKEN = ""
    
    Para criar um arquivo de log, basta definir a flag `LOG_FILE` com o caminho desejado.
 
-## Executar
+### Executar
 
 **Entre na pasta `parser`**
 
-Geral:
 `python3 run.py`
    
 ### Technologias 
