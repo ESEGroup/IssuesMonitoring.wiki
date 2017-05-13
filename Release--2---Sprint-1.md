@@ -1,7 +1,7 @@
 # Dívida Técnica
 ## Manual de Usuário
 
-### Melhorias
+# Melhorias
 ## Modificar template do ISSUES Monitoring
 ## Separar os cadastros (laboratório, membros relacionando a um laboratório e equipamentos)
 ## Deixar claro pro usuário as unidades das medidas  
@@ -11,7 +11,7 @@
 ## Acrescentar identificação do laboratório nos dados recolhidos pelo Parser
 
 
-### Novos requisitos
+# Novos requisitos
 ## RF02 O sistema deve notificar por e-mail os usuários autenticados no laboratório caso as condições de ambiente não estejam de acordo com a zona de conforto. (Os dados não serão obtidos diretamente do arduido nessa sprint)
 - [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 - [Alteração dos valores da zona de conforto (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/16)
