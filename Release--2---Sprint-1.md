@@ -8,7 +8,7 @@
 ## [Acrescentar identificação do laboratório nos dados recolhidos pelo Parser](https://github.com/ESEGroup/IssuesMonitoring/issues/46)
 
 
-# NRequisitos
+# Requisitos
 ## RF02 O sistema deve notificar por e-mail os usuários autenticados no laboratório caso as condições de ambiente não estejam de acordo com a zona de conforto. (Os dados não serão obtidos diretamente do arduido nessa sprint)
 - [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 - [Alteração dos valores da zona de conforto (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/16)
