@@ -3,7 +3,7 @@
 ## Manual de Instalação
 
 # Melhorias
-## Modificar template do ISSUES Monitoring
+## [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)
 ## Separar os cadastros (laboratório, membros relacionando a um laboratório e equipamentos)
 ## Deixar claro pro usuário as unidades das medidas  
 ## Tirar luminosidade do cadastro
