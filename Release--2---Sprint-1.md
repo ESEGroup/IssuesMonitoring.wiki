@@ -4,15 +4,11 @@
 
 # Melhorias
 ## [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)
-## Separar os cadastros (laboratório, membros relacionando a um laboratório e equipamentos)
-## Deixar claro pro usuário as unidades das medidas  
-## Tirar luminosidade do cadastro
-## Mudar ícone de Aprovar usuário e Tornar admin
-## Acrescentar exibição da lista de laboratórios já cadastrados
-## Acrescentar identificação do laboratório nos dados recolhidos pelo Parser
+## [Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)
+## [Acrescentar identificação do laboratório nos dados recolhidos pelo Parser](https://github.com/ESEGroup/IssuesMonitoring/issues/46)
 
 
-# Novos requisitos
+# NRequisitos
 ## RF02 O sistema deve notificar por e-mail os usuários autenticados no laboratório caso as condições de ambiente não estejam de acordo com a zona de conforto. (Os dados não serão obtidos diretamente do arduido nessa sprint)
 - [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
 - [Alteração dos valores da zona de conforto (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/16)
