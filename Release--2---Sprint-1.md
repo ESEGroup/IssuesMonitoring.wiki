@@ -1,5 +1,6 @@
 # Dívida Técnica
 ## Manual de Usuário
+## Manual de Instalação
 
 # Melhorias
 ## Modificar template do ISSUES Monitoring
