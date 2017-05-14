@@ -13,7 +13,7 @@
 - ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
 - ~~[Alteração dos valores da zona de conforto (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/16)~~
 - [Identificar anomalias e notificar usuários (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/15)
-- [Integrar sensores no Arduino](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
+- [Integrar sensores no Arduino (Arduino) ](https://github.com/ESEGroup/IssuesMonitoring/issues/2)
 - [Ler as medidas dos sensores (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/4)
 - [Calcular média aritmética das medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/31)
 - [Envio das medidas para o servidor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/48)
