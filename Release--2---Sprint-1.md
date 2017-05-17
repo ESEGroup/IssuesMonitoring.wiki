@@ -27,7 +27,7 @@
 - [Falha de comunicação com o servidor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/49)
 
 ## RF05 O sistema deve notificar ao responsável do laboratório para que ele apague as luzes caso não existam usuários presentes. (Os dados não serão obtidos diretamente do arduido nessa sprint)
-- [Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)
+- ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
 - [Identificar se há luz acesa e notificar responsável (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/25)
 
 ## RF09 O sistema deve permitir a edição do registro de usuários do laboratório.
