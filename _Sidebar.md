@@ -2,7 +2,7 @@
 
 * [Página Inicial](https://github.com/ESEGroup/IssuesMonitoring/wiki)
 
-**Projeto**
+**Planejamento**
 
 * [Release 1](https://github.com/ESEGroup/IssuesMonitoring/wiki/Release-1)
 * [Release 2 - Sprint 1](https://github.com/ESEGroup/IssuesMonitoring/wiki/Release--2---Sprint-1)
