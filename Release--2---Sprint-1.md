@@ -28,6 +28,6 @@
 - ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
 - [Identificar se há luz acesa e notificar responsável (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/25)
 
-## ~~[RF09 O sistema deve permitir a edição do registro de usuários do laboratório.](https://github.com/ESEGroup/IssuesMonitoring/issues/53)~~
+## RF09 ~~[O sistema deve permitir a edição do registro de usuários do laboratório.](https://github.com/ESEGroup/IssuesMonitoring/issues/53)~~
 
 ## RF10 ~~[O sistema deve permitir edição do registro de usuários do sistema Issues Monitoring.](https://github.com/ESEGroup/IssuesMonitoring/issues/54)~~
