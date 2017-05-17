@@ -1,7 +1,6 @@
 # Dívida Técnica
-### Desenvolver Manual de Usuário
-### Desenvolver Manual de Instalação
-### Verificação de Consistência entre MER e Diagrama de Classes
+### [Desenvolver Manuais de Instalação e de Usuário](https://github.com/ESEGroup/IssuesMonitoring/issues/50)
+### Verificação de Consistência entre [MER](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaBancoDeDados_ISSUES.png) e [Diagrama de Classes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaClasses_ISSUES.png)
 ### Testes
 - Planejamento de Testes
 - Especificação de casos e roteiros de Testes Funcionais
