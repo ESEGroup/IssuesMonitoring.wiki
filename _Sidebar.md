@@ -15,4 +15,3 @@
 **Decisões Técnicas**
 
 * [Gerenciamento do Repositório](https://github.com/ESEGroup/IssuesMonitoring/wiki/Gerenciamento-do-Reposit%C3%B3rio)
-<br>
