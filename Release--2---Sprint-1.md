@@ -1,13 +1,19 @@
 # Dívida Técnica
-## Manual de Usuário
-## Manual de Instalação
+### Desenvolver Manual de Usuário
+### Desenvolver Manual de Instalação
+### Verificação de Consistência entre MER e Diagrama de Classes
+### Testes
+- Planejamento de Testes
+- Especificação de casos e roteiros de Testes Funcionais
+- Execução/Automatização (testes unitários e sistemas) e Report dos testes;
+<br>
 
 # Melhorias
 ## [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)
 ## [Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)
 ## [Acrescentar identificação do laboratório nos dados recolhidos pelo Parser](https://github.com/ESEGroup/IssuesMonitoring/issues/46)
 
-
+<br>
 # Requisitos
 ## RF02 O sistema deve notificar por e-mail os usuários autenticados no laboratório caso as condições de ambiente não estejam de acordo com a zona de conforto. (Os dados não serão obtidos diretamente do arduido nessa sprint)
 - ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
