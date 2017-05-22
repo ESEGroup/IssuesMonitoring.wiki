@@ -19,14 +19,14 @@
 - ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
 - ~~[Alteração dos valores da zona de conforto (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/16)~~
 - ~~[Registrar dados do Arduino no banco de dados (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/26)~~
-- [Identificar anomalias e notificar usuários (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/15)
+- ~~[Identificar anomalias e notificar usuários (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/15)~~
 - ~~[Integrar sensores no Arduino (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/2)~~
 - ~~[Ler as medidas dos sensores (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/4)~~
 - ~~[Calcular média aritmética das medidas do sensor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/31)~~
 
 ## RF05 O sistema deve notificar ao responsável do laboratório para que ele apague as luzes caso não existam usuários presentes. (Os dados não serão obtidos diretamente do arduido nessa sprint)
 - ~~[Manter registro de usuários do Issues Monitoring (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/11)~~
-- [Identificar se há luz acesa e notificar responsável (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/25)
+- ~~[Identificar se há luz acesa e notificar responsável (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/25)~~
 
 ## RF09 ~~[O sistema deve permitir a edição do registro de usuários do laboratório.](https://github.com/ESEGroup/IssuesMonitoring/issues/53)~~
 
