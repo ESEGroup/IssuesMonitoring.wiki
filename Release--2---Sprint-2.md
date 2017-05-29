@@ -1,27 +1,21 @@
-
-Dívida Técnica
-
-•Melhorias na parte web - Carlos e Paulo
-
-
+# Dívida Técnica
+### [Desenvolver Manuais de Instalação e de Usuário](https://github.com/ESEGroup/IssuesMonitoring/issues/50)
+#### [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)
+#### [Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)
+colocar isso na issue
 ◦Pegar modelo dos outros sistemas do cliente para mudar o template (GHT)
-
-
 ◦Separar os cadastros (laboratório, membros relacionando a um laboratório e equipamentos)
-
-
 ◦Mudar ícone de Aprovar usuário e Tornar admin
-
-
 ◦Listar laboratórios 
 
 
-◦E o que mais foi falado em aula
+### Testes
+- Planejamento de Testes
+- Especificação de casos e roteiros de Testes Funcionais
+- Execução/Automatização (testes unitários e sistemas) e Report dos testes;
+<br>
 
-
-RF20 - Arduino enviar dados e Registrar dados do arduino no banco (comunicação com o servidor é um problema) Trio
-
-Planejamento das estratégias de teste, Casos de Teste e Execução dos testes- Funcionais - Silvia, Marcelo, Yago, Bruno, Débora e Brian
-
-Testes Unitários - Código e execução - Cada um faz para o que implementou
+# Requisitos
+## RF20 - Arduino enviar dados para servidor
+## Registrar dados do arduino no banco de dados
 
