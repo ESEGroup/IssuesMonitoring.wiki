@@ -1,17 +1,27 @@
-Não são necessariamente essas atividades da Sprint 2 da Release 2. Apenas coloquei aqui para não perdermos.
 
-# Requisitos
-## RF02 O sistema deve notificar por e-mail os usuários autenticados no laboratório caso as condições de ambiente não estejam de acordo com a zona de conforto. (Os dados não serão obtidos diretamente do arduino nessa sprint)
-- [Envio das medidas para o servidor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/48)
-- [Falha de comunicação com o servidor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/49)
+Dívida Técnica
 
-## RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
-- [Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)
-- [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
+•Melhorias na parte web - Carlos e Paulo
 
-## RF04 O sistema deve gerar gráficos referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
-- [Analisar graficamente os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/19)
-- [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
 
-## RF05 
-- [Solicitar encerramento dos serviços de um computador em caso de não conformidade com zona de conforto por 5 minutos (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/29)
+◦Pegar modelo dos outros sistemas do cliente para mudar o template (GHT)
+
+
+◦Separar os cadastros (laboratório, membros relacionando a um laboratório e equipamentos)
+
+
+◦Mudar ícone de Aprovar usuário e Tornar admin
+
+
+◦Listar laboratórios 
+
+
+◦E o que mais foi falado em aula
+
+
+RF20 - Arduino enviar dados e Registrar dados do arduino no banco (comunicação com o servidor é um problema) Trio
+
+Planejamento das estratégias de teste, Casos de Teste e Execução dos testes- Funcionais - Silvia, Marcelo, Yago, Bruno, Débora e Brian
+
+Testes Unitários - Código e execução - Cada um faz para o que implementou
+
