@@ -6,7 +6,7 @@
 
 [Diagrama de Componentes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaDeComponentes_ISSUES.png)
 
-[Especificação de Requisitos](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Documento%20de%20vis%C3%A3o%20e%20requisitos.pdf)
+[Especificação de Requisitos](https://github.com/ESEGroup/IssuesMonitoring/blob/development/artefatos/Documento%20de%20vis%C3%A3o%20e%20requisitos.pdf)
 
 [Cenários - Sistema Web](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Cen%C3%A1rios%20-%20Sistema%20Web.pdf)
 
