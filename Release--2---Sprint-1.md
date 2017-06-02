@@ -2,8 +2,8 @@
 ### [Desenvolver Manuais de Instalação e de Usuário](https://github.com/ESEGroup/IssuesMonitoring/issues/50)
 ### ~~Verificação de Consistência entre [MER](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaBancoDeDados_ISSUES.png) e [Diagrama de Classes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaClasses_ISSUES.png)~~
 ### Testes
-- Planejamento de Testes
-- Especificação de casos e roteiros de Testes Funcionais
+- ~~Planejamento de Testes~~
+- ~~Especificação de casos e roteiros de Testes Funcionais~~
 - Execução/Automatização (testes unitários e sistemas) e Report dos testes;
 <br>
 
