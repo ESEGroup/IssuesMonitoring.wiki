@@ -4,8 +4,8 @@
 #### [Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)
 
 ### Testes
-- Planejamento de Testes
-- Especificação de casos e roteiros de Testes Funcionais
+-~~ Planejamento de Testes~~
+-~~ Especificação de casos e roteiros de Testes Funcionais~~
 - Execução/Automatização (testes unitários e sistemas) e Report dos testes;
 <br>
 
