@@ -1,5 +1,7 @@
 ## Documentos e Artefatos
 
+[Manual do Usuário](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Manual%20do%20Usu%C3%A1rio.pdf)
+
 [Diagrama de Classes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaClasses_ISSUES.png)
 
 [Diagrama do Banco de Dados](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaBancoDeDados_ISSUES.png)
@@ -21,8 +23,6 @@
 [Casos de Testes- Testlink](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Casos%20de%20Testes.pdf)
 
 [Planejamento de Testes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TemplatedePlanejamentodeTestes.docx(1).pdf)
-
-[Manual do Usuário - PDF](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Manual%20do%20Usu%C3%A1rio.pdf)
 
 ### Leituras Adicionais:
 
