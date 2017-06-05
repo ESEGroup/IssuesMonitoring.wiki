@@ -24,8 +24,6 @@
 
 [Manual do Usuário - PDF](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Issues%20Monitoring%20-%20Manual%20do%20Usu%C3%A1rio.pdf)
 
-[Manual do Usuário - versão Google Drive](https://drive.google.com/open?id=1E0DOWbDEK3O_asxbiWM2XAFGPrwqGUtCrmsp08XQrFw)
-
 ### Leituras Adicionais:
 
 [Manual de Cadastramento do MyDenox](https://github.com/ESEGroup/IssuesMonitoring/wiki/Manual-de-Cadastramento-do-MyDenox)
