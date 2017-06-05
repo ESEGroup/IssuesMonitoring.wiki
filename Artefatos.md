@@ -17,7 +17,7 @@
 [Cenários - MyDenox/Parser](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Cen%C3%A1rios%20-%20MyDenox_Parser_.pdf)
 
 [Planos de Teste](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/PlanosdeTeste.pdf)
-
+[Casos de Testes- Testlink] (IssuesMonitoring/artefatos/Casos de Testes.pdf)
 [Manual do Usuário - PDF](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Issues%20Monitoring%20-%20Manual%20do%20Usu%C3%A1rio.pdf)
 
 [Manual do Usuário - versão Google Drive](https://drive.google.com/open?id=1E0DOWbDEK3O_asxbiWM2XAFGPrwqGUtCrmsp08XQrFw)
