@@ -20,6 +20,8 @@
 
 [Casos de Testes- Testlink](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Casos%20de%20Testes.pdf)
 
+[Planejamento de Testes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TemplatedePlanejamentodeTestes.docx(1).pdf)
+
 [Manual do Usuário - PDF](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Issues%20Monitoring%20-%20Manual%20do%20Usu%C3%A1rio.pdf)
 
 [Manual do Usuário - versão Google Drive](https://drive.google.com/open?id=1E0DOWbDEK3O_asxbiWM2XAFGPrwqGUtCrmsp08XQrFw)
