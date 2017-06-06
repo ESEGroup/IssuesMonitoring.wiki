@@ -20,7 +20,7 @@
 
 [Planos de Teste](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/PlanosdeTeste.pdf)
 
-[Casos de Testes- Testlink](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Casos%20de%20Testes.pdf)
+[Casos de Testes- Testlink](https:https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TestLink.pdf)
 
 [Planejamento de Testes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TemplatedePlanejamentodeTestes.pdf)
 
