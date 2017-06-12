@@ -7,7 +7,7 @@
 * [Release 1](https://github.com/ESEGroup/IssuesMonitoring/wiki/Release-1)
 * [Release 2 - Sprint 1](https://github.com/ESEGroup/IssuesMonitoring/wiki/Release--2---Sprint-1)
 * [Release 2 - Sprint 2](https://github.com/ESEGroup/IssuesMonitoring/wiki/Release--2---Sprint-2)
-* [Release 3](https://github.com/ESEGroup/IssuesMonitoring/wiki/Release--3)
+* [Release 3 - Sprint 1](https://github.com/ESEGroup/IssuesMonitoring/wiki/Release--3---Sprint-1)
 
 **Documentos**
 
