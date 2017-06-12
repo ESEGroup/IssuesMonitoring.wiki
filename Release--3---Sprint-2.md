@@ -4,7 +4,6 @@
 # Requisitos
 
 ## RF12 O sistema deve enviar solicitações de ação (ex.: desligar computador) para o responsável pelo laboratório em caso de não-conformidade com a zona de conforto por mais de 5 minutos. 
-Sprint 
 
 ## RF15 O sistema deve manter o registro das ações realizadas pelos usuários no laboratório relativas à resolução de anomalias das condições de ambiente e luminosidade do mesmo.
 
