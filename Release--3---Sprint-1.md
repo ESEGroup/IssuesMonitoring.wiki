@@ -19,4 +19,3 @@
 
 ## RF20 O sistema deve enviar as medidas de ambiente coletadas para o servidor
 - [Envio das medidas para o servidor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/48)
-- [Falha de comunicação com o servidor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/49)
