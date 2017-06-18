@@ -14,7 +14,7 @@ Dentro do sistema, foram criados três perfis de usuários com diferentes funç�
     * Associar casos de testes a um plano de testes; associar testes a uma build;
     * Visualizar relatórios de testes. 
 
-(Pode tudo!)
+    (Pode tudo!)
 
 O ideal é que esse perfil desempenhe somente as funções de criar o plano de testes, as builds de testes e atribuir responsáveis para cada caso de teste.
 
