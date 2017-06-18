@@ -6,7 +6,15 @@ Dentro do sistema, foram criados três perfis de usuários com diferentes funç�
 
 * Líderes de Teste:  Yago e Silvia
 
-  * Permissões: manter e executar plano de teste; manter e executar casos de testes; criar uma build de testes (ex: criar uma build para os testes referentes a R1, R2, R3-SP1); associar casos de testes a um plano de testes; associar testes a uma build; visualizar relatórios de testes. (Pode tudo!)
+  * Permissões: 
+
+    * Manter e executar plano de teste;
+    * Manter e executar casos de testes;
+    * Criar uma build de testes (ex: criar uma build para os testes referentes a R1, R2, R3-SP1);
+    * Associar casos de testes a um plano de testes; associar testes a uma build; visualizar relatórios de testes. 
+
+(Pode tudo!)
+
 O ideal é que esse perfil desempenhe somente as funções de criar plano de testes, build de testes e atribuir responsáveis para cada caso de teste.
 
 * Designer/Projetista de Teste:  Débora
