@@ -1,7 +1,3 @@
-# Dívida Técnica
-## RF12 O sistema deve enviar solicitações de ação (ex.: desligar computador) para o responsável pelo laboratório em caso de não-conformidade com a zona de conforto por mais de 5 minutos. 
-- [Solicitar encerramento dos serviços de um equipamento em caso de não conformidade a com zona de conforto por 5 minutos seguidos](https://github.com/ESEGroup/IssuesMonitoring/issues/29)
-
 # Melhoria
 #### [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/73)
 
