@@ -1,5 +1,9 @@
+# Dívida Técnica
+Gráficos e Relatório
+
 # Melhoria
 #### [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/73)
+Artefatos
 
 # Requisitos
 
