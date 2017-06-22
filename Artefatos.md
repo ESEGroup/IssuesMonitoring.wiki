@@ -22,7 +22,6 @@
 
 [Casos de Testes- Testlink](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TestLink.pdf)
 
-[Planejamento de Testes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TemplatedePlanejamentodeTestes.pdf)
 
 ### Leituras Adicionais:
 
