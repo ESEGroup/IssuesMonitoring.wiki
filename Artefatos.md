@@ -18,7 +18,7 @@
 
 [Cenários - MyDenox/Parser](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Cen%C3%A1rios%20-%20MyDenox_Parser_.pdf)
 
-[Planos de Teste](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/PlanosdeTeste.pdf)
+[Planos de Teste](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TemplatedePlanejamentodeTestes.docx(1).pdf)
 
 [Casos de Testes- Testlink](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TestLink.pdf)
 
