@@ -5,7 +5,7 @@
 - [Solicitar encerramento dos serviços de um equipamento em caso de não conformidade a com zona de conforto por 5 minutos seguidos](https://github.com/ESEGroup/IssuesMonitoring/issues/29)
 
 # Melhoria
-#### [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/70)
+#### ~~[Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/70)~~
 
 # Requisitos
 
@@ -14,8 +14,8 @@
 - [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
 
 ## RF04 O sistema deve gerar gráficos referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
-- [Analisar graficamente os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/19)
-- [Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)
+- ~~[Analisar graficamente os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/19)~~
+- ~~[Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)~~
 
 ## RF19 O sistema deve notificar aos usuários autenticados e aos responsáveis pelo laboratório caso seja detectada uma falha de comunicação entre os seus componentes.
 
