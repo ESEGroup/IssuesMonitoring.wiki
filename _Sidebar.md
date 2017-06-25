@@ -1,7 +1,7 @@
 **Wiki**
 
 * [Página Inicial](https://github.com/ESEGroup/IssuesMonitoring/wiki)
-* [TestLink do Projeto](https://github.com/ESEGroup/IssuesMonitoring/wiki/TestLink-do-Projeto)
+
 
 
 
@@ -20,3 +20,4 @@
 **Decisões Técnicas**
 
 * [Gerenciamento do Repositório](https://github.com/ESEGroup/IssuesMonitoring/wiki/Gerenciamento-do-Reposit%C3%B3rio)
+* [TestLink do Projeto](https://github.com/ESEGroup/IssuesMonitoring/wiki/TestLink-do-Projeto)
