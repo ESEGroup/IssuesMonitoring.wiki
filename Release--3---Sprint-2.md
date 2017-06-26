@@ -2,7 +2,7 @@
 Gráficos e Relatório
 
 # Melhoria
-#### [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/73)
+#### ~~[Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/73)~~
 Artefatos
 
 # Requisitos
