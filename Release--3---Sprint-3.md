@@ -50,6 +50,10 @@ Revisar código-fonte
 
 ## Acrescentar nome e descrição a equipamentos
 
+## Editar equipamento
+
+## Editar usuário, tanto do laboratório quanto do sistema
+
 ## Arduino
 - [Emular arduino](https://github.com/ESEGroup/IssuesMonitoring/issues/105)
 
