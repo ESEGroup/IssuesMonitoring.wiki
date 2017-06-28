@@ -5,7 +5,7 @@
 
 # Melhorias
 ## Modificações relacionadas à gráficos
-- Mudar a maneira como mostra a lista de equipamentos para opção de temperatura
+- Mudar a maneira como mostra a lista de equipamentos para opção de temperatura. Uma opção deve ser Temperatura Lab e a outra Temperatura Equipamento. Ao clicar em equipamento, deve mostrar um dropdown com os equipamentos do lab.
 - Mudar calendário
 - [Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)
 - Centralizar a div do gráfico
