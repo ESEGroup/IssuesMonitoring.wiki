@@ -2,7 +2,7 @@
 Issue relacionada a teste e documentos:
 https://github.com/ESEGroup/IssuesMonitoring/issues/99
 
-## Testes
+## Testes (todo mundo)
 - [Executar casos de teste já descritos](https://github.com/ESEGroup/IssuesMonitoring/issues/106)
 - Executar todos os casos de teste
 
