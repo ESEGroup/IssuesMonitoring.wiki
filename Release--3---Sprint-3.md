@@ -41,7 +41,7 @@ Revisar código-fonte
 - Mostrar log com anomalias resolvidas
 - Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"
 
-## Acrescentar nome e descrição a equipamentos (Paulo já fez. Ver se já tem issue, se não tiver, criar e fechar)
+## [Acrescentar nome e descrição a equipamentos](https://github.com/ESEGroup/IssuesMonitoring/issues/103)
 
 ## Editar equipamento
 
