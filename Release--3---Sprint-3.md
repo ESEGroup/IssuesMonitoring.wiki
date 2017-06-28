@@ -11,7 +11,7 @@
 ## Revisão de Código (Yago)
 Revisar código-fonte
 - Comentar código
-- Excluir dead code
+- ~~Excluir dead code~~
 
 
 # Melhorias
@@ -39,7 +39,7 @@ Revisar código-fonte
 
 ## Modificações relacionadas à anomalias (Yago)
 - Mostrar log com anomalias resolvidas
-- Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"
+- ~~Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"~~
 
 ## ~~[Acrescentar nome e descrição a equipamentos](https://github.com/ESEGroup/IssuesMonitoring/issues/103)~~
 
