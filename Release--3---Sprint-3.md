@@ -6,4 +6,47 @@ Gráficos e Relatório
 
 ## RF04 O sistema deve gerar gráficos referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
 - ~~[Analisar graficamente os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/19)~~
-- ~~[Enviar dados ao Sistema Web para a exibição de gráficos e relatórios (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/17)~~
+
+
+https://github.com/ESEGroup/IssuesMonitoring/issues/107
+
+# Melhorias
+## Modificações relacionadas à gráficos
+Mudar calendário
+Colocar data do dia como default
+Centralizar a div do gráfico
+Mudar as datas mostradas de epoch para data
+Tirar cálculos da view e colocar em common
+Traduzir calendário
+
+## Modificações relacionadas à relatórios
+Mudar calendário
+Colocar data do dia como default
+Mudar as datas mostradas de epoch para data
+Tirar cálculos da view e colocar em common
+Traduzir calendário
+
+## Modificações relacionadas à anomalias
+- [Mostrar log com anomalias resolvidas]
+- [Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"]
+
+## Acrescentar nome e descrição a equipamentos
+
+## Testes
+Revisar e evoluir cenários
+Revisar e evoluir casos de teste
+Executar todos os casos de teste
+
+## Revisão de Documentos
+Evoluir modelos de classe e ER e manter consistência entre eles
+Manual do Usuário (atualizar e evoluir)
+Manual de Instalação:
+- Como instalar
+- Passo a passo
+- Tecnologias
+
+## Revisão de Código
+Revisar código-fonte
+- Comentar código
+- Excluir dead code
+Emular arduino
