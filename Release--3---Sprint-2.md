@@ -20,6 +20,3 @@ Artefatos
 
 ## RF16 O sistema deve notificar aos usuários autenticados e aos responsáveis pelo laboratório caso usuário tenha solucionado uma anomalia.
 - ~~[Enviar e-mail quando uma ação é registrada](https://github.com/ESEGroup/IssuesMonitoring/issues/81)~~
-
-## RF18 O sistema deve permitir que um usuário solicite o restabelecimento de energia de uma máquina após um desligamento automático. 
-- [Sistema avisa pro arduino restabelecer energia](https://github.com/ESEGroup/IssuesMonitoring/issues/82)
