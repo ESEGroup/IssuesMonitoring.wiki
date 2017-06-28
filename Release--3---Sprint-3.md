@@ -7,7 +7,7 @@ https://github.com/ESEGroup/IssuesMonitoring/issues/99
 - Revisar e evoluir casos de teste
 - Executar todos os casos de teste
 
-## Revisão de Documentos (Débora)
+## Revisão de Documentos (Débora, Silvia)
 - Evoluir modelos de classe e ER e manter consistência entre eles
 - Manual do Usuário (atualizar e evoluir)
 - Revisar e evoluir cenários
@@ -44,7 +44,7 @@ Revisar código-fonte
 - Tirar cálculos da view e colocar em common
 - Traduzir calendário
 
-## Modificações relacionadas à anomalias
+## Modificações relacionadas à anomalias (Yago)
 - Mostrar log com anomalias resolvidas
 - Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"
 
