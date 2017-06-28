@@ -8,12 +8,10 @@ Gráficos e Relatório
 - ~~[Analisar graficamente os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/19)~~
 
 
-https://github.com/ESEGroup/IssuesMonitoring/issues/107
-
 # Melhorias
 ## Modificações relacionadas à gráficos
 Mudar calendário
-Colocar data do dia como default
+- [Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)
 Centralizar a div do gráfico
 Mudar as datas mostradas de epoch para data
 Tirar cálculos da view e colocar em common
@@ -21,7 +19,7 @@ Traduzir calendário
 
 ## Modificações relacionadas à relatórios
 Mudar calendário
-Colocar data do dia como default
+- [Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)
 Mudar as datas mostradas de epoch para data
 Tirar cálculos da view e colocar em common
 Traduzir calendário
