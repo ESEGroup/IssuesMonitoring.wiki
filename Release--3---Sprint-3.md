@@ -1,20 +1,12 @@
 # Dívida Técnica
-Issue relacionada a teste e documentos:
-https://github.com/ESEGroup/IssuesMonitoring/issues/99
-
 ## Testes (todo mundo)
 - [Executar casos de teste já descritos](https://github.com/ESEGroup/IssuesMonitoring/issues/106)
 - Executar todos os casos de teste
 
 ## Revisão de Documentos (Débora, Silvia)
-- Evoluir modelos de classe e ER e manter consistência entre eles
-- Manual do Usuário (atualizar e evoluir)
-- Revisar e evoluir cenários
-- Revisar e evoluir casos de teste
-Manual de Instalação:
-- Como instalar
-- Passo a passo
-- Tecnologias
+- [Atualização e Evolução de Artefatos](https://github.com/ESEGroup/IssuesMonitoring/issues/104)
+https://github.com/ESEGroup/IssuesMonitoring/issues/99
+- [Evolução de manuais](https://github.com/ESEGroup/IssuesMonitoring/issues/109)
 
 ## Revisão de Código (Yago)
 Revisar código-fonte
