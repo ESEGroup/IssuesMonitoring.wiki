@@ -38,6 +38,7 @@ Revisar código-fonte
 - Traduzir calendário
 
 ## Modificações relacionadas à relatórios
+- Revisar mensagens que aparecem de que Não há membros, quando há
 - Mudar calendário
 - [Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)
 - Mudar as datas mostradas de epoch para data
