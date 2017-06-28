@@ -7,7 +7,7 @@ https://github.com/ESEGroup/IssuesMonitoring/issues/99
 - Revisar e evoluir casos de teste
 - Executar todos os casos de teste
 
-## Revisão de Documentos
+## Revisão de Documentos (Débora)
 - Evoluir modelos de classe e ER e manter consistência entre eles
 - Manual do Usuário (atualizar e evoluir)
 - Revisar e evoluir cenários
