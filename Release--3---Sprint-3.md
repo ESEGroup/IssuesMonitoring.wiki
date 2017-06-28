@@ -4,19 +4,19 @@ https://github.com/ESEGroup/IssuesMonitoring/issues/99
 
 ## Testes
 - [Executar casos de teste já descritos](https://github.com/ESEGroup/IssuesMonitoring/issues/106)
-- Revisar e evoluir casos de teste
 - Executar todos os casos de teste
 
 ## Revisão de Documentos (Débora, Silvia)
 - Evoluir modelos de classe e ER e manter consistência entre eles
 - Manual do Usuário (atualizar e evoluir)
 - Revisar e evoluir cenários
+- Revisar e evoluir casos de teste
 Manual de Instalação:
 - Como instalar
 - Passo a passo
 - Tecnologias
 
-## Revisão de Código
+## Revisão de Código (Yago)
 Revisar código-fonte
 - Comentar código
 - Excluir dead code
