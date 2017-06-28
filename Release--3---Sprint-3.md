@@ -5,6 +5,7 @@
 
 # Melhorias
 ## Modificações relacionadas à gráficos
+- Mudar a maneira como mostra a lista de equipamentos para opção de temperatura
 - Mudar calendário
 - [Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)
 - Centralizar a div do gráfico
