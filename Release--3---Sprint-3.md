@@ -52,3 +52,6 @@ Revisar código-fonte
 
 ## Arduino
 - [Emular arduino](https://github.com/ESEGroup/IssuesMonitoring/issues/105)
+
+## RF18 O sistema deve permitir que um usuário solicite o restabelecimento de energia de uma máquina após um desligamento automático. 
+- [Sistema avisa pro arduino restabelecer energia](https://github.com/ESEGroup/IssuesMonitoring/issues/82)
