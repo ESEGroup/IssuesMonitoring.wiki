@@ -1,8 +1,4 @@
 # Dívida Técnica
-
-## RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
-- [Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)
-
 Issue relacionada a teste e documentos:
 https://github.com/ESEGroup/IssuesMonitoring/issues/99
 
@@ -27,6 +23,9 @@ Revisar código-fonte
 
 
 # Melhorias
+## RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
+- [Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)
+
 ## Modificações relacionadas à gráficos
 - Arrumar o cálculo da média
 - Mudar a maneira como mostra a lista de equipamentos para opção de temperatura. Uma opção deve ser Temperatura Lab e a outra Temperatura Equipamento. Ao clicar em equipamento, deve mostrar um dropdown com os equipamentos do lab.
