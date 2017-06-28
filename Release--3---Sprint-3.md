@@ -5,7 +5,7 @@
 
 ## Revisão de Documentos (Débora, Silvia)
 - [Atualização e Evolução de Artefatos](https://github.com/ESEGroup/IssuesMonitoring/issues/104)
-https://github.com/ESEGroup/IssuesMonitoring/issues/99
+- [Atualização e Evolução de Artefatos (2)](https://github.com/ESEGroup/IssuesMonitoring/issues/99)
 - [Evolução de manuais](https://github.com/ESEGroup/IssuesMonitoring/issues/109)
 
 ## Revisão de Código (Yago)
@@ -53,4 +53,4 @@ Revisar código-fonte
 ## RF18 O sistema deve permitir que um usuário solicite o restabelecimento de energia de uma máquina após um desligamento automático. 
 - [Sistema avisa pro arduino restabelecer energia](https://github.com/ESEGroup/IssuesMonitoring/issues/82)
 
-##RF13 O sistema deve desligar um computador em caso de emergência (superaquecimento, por exemplo) (Arduino)
+## RF13 O sistema deve desligar um computador em caso de emergência (superaquecimento, por exemplo) (Arduino)
