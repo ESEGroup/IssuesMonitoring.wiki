@@ -30,10 +30,14 @@ Mudar calendário
 
 ## Acrescentar nome e descrição a equipamentos
 
+Issue relacionada a teste e documentos:
+https://github.com/ESEGroup/IssuesMonitoring/issues/99
+
 ## Testes
-Revisar e evoluir cenários
-Revisar e evoluir casos de teste
-Executar todos os casos de teste
+- [Executar casos de teste já descritos](https://github.com/ESEGroup/IssuesMonitoring/issues/106)
+- Revisar e evoluir cenários
+- Revisar e evoluir casos de teste
+- Executar todos os casos de teste
 
 ## Revisão de Documentos
 Evoluir modelos de classe e ER e manter consistência entre eles
@@ -47,4 +51,5 @@ Manual de Instalação:
 Revisar código-fonte
 - Comentar código
 - Excluir dead code
-Emular arduino
+
+- [Emular arduino](https://github.com/ESEGroup/IssuesMonitoring/issues/105)
