@@ -27,8 +27,8 @@ Tirar cálculos da view e colocar em common
 Traduzir calendário
 
 ## Modificações relacionadas à anomalias
-- [Mostrar log com anomalias resolvidas]
-- [Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"]
+- Mostrar log com anomalias resolvidas
+- Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"
 
 ## Acrescentar nome e descrição a equipamentos
 
