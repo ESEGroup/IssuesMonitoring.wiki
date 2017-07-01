@@ -1,5 +1,5 @@
 # Dívida Técnica
-### [Desenvolver Manuais de Instalação e de Usuário](https://github.com/ESEGroup/IssuesMonitoring/issues/50)
+### ~~[Desenvolver Manuais de Instalação e de Usuário](https://github.com/ESEGroup/IssuesMonitoring/issues/50)~~
 ### ~~Verificação de Consistência entre [MER](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaBancoDeDados_ISSUES.png) e [Diagrama de Classes](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/DiagramaClasses_ISSUES.png)~~
 ### Testes
 - ~~Planejamento de Testes~~
@@ -8,9 +8,9 @@
 <br>
 
 # Melhorias
-#### [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)
-#### [Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)
-#### [Acrescentar identificação do laboratório nos dados recolhidos pelo Parser](https://github.com/ESEGroup/IssuesMonitoring/issues/46)
+#### ~~[Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)~~
+#### ~~[Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)~~
+#### ~~[Acrescentar identificação do laboratório nos dados recolhidos pelo Parser](https://github.com/ESEGroup/IssuesMonitoring/issues/46)~~
 
 <br>
 
