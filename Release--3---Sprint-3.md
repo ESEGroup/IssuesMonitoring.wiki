@@ -37,15 +37,15 @@ Revisar código-fonte
 - Tirar cálculos da view e colocar em common
 - Traduzir calendário
 
-## Modificações relacionadas à anomalias (Yago)
-- Mostrar log com anomalias resolvidas
+## Modificações relacionadas à anomalias
+- ~~Mostrar log com anomalias resolvidas~~
 - ~~Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"~~
 
 ## ~~[Acrescentar nome e descrição a equipamentos](https://github.com/ESEGroup/IssuesMonitoring/issues/103)~~
 
 ## Editar equipamento (Bruno e Brian)
 
-## Editar usuário, tanto do laboratório quanto do sistema (Bruno e Brian)
+## ~~Editar usuário, tanto do laboratório quanto do sistema (Bruno e Brian)~~
 
 ## Arduino
 - ~~[Emular arduino](https://github.com/ESEGroup/IssuesMonitoring/issues/105)~~
