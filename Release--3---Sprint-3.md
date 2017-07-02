@@ -16,7 +16,7 @@ Revisar código-fonte
 
 # Melhorias
 ## RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
-- [Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)
+- ~~[Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)~~
 
 ## Modificações relacionadas à gráficos
 - Arrumar o cálculo da média
