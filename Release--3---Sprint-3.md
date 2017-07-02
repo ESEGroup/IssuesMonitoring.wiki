@@ -43,7 +43,7 @@ Revisar código-fonte
 
 ## ~~[Acrescentar nome e descrição a equipamentos](https://github.com/ESEGroup/IssuesMonitoring/issues/103)~~
 
-## Editar equipamento (Bruno e Brian)
+## ~~Editar equipamento (Bruno e Brian)~~
 
 ## ~~Editar usuário, tanto do laboratório quanto do sistema (Bruno e Brian)~~
 
