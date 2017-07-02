@@ -27,7 +27,7 @@ Revisar código-fonte
 - Centralizar a div do gráfico
 - Mudar as datas mostradas de epoch para data
 - Tirar cálculos da view e colocar em common
-- Traduzir calendário
+- ~~Traduzir calendário~~
 
 ## Modificações relacionadas à relatórios
 - Revisar mensagens que aparecem de que Não há membros, quando há
@@ -35,7 +35,7 @@ Revisar código-fonte
 - [Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)
 - Mudar as datas mostradas de epoch para data
 - Tirar cálculos da view e colocar em common
-- Traduzir calendário
+- ~~Traduzir calendário~~
 
 ## Modificações relacionadas à anomalias
 - ~~Mostrar log com anomalias resolvidas~~
