@@ -14,8 +14,8 @@ Revisar código-fonte
 - ~~Excluir dead code~~
 
 
-# Melhorias
-## RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.
+# ~~Melhorias~~
+## ~~RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.~~
 - ~~[Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)~~
 
 ## Modificações relacionadas à gráficos
@@ -29,7 +29,7 @@ Revisar código-fonte
 - Tirar cálculos da view e colocar em common
 - ~~Traduzir calendário~~
 
-## Modificações relacionadas à relatórios
+## ~~Modificações relacionadas à relatórios~~
 - ~~Revisar mensagens que aparecem de que Não há membros, quando há~~
 - ~~Mudar calendário~~
 - ~~[Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)~~
@@ -37,7 +37,7 @@ Revisar código-fonte
 - ~~Tirar cálculos da view e colocar em common~~
 - ~~Traduzir calendário~~
 
-## Modificações relacionadas à anomalias
+## ~~Modificações relacionadas à anomalias~~
 - ~~Mostrar log com anomalias resolvidas~~
 - ~~Mostrar mensagem de anomalia como "Temperatura (ou Umidade) fora da zona de conforto, acima de ?"~~
 
@@ -47,6 +47,6 @@ Revisar código-fonte
 
 ## ~~Editar usuário, tanto do laboratório quanto do sistema (Bruno e Brian)~~
 
-## Arduino
+## ~~Arduino~~
 - ~~[Emular arduino](https://github.com/ESEGroup/IssuesMonitoring/issues/105)~~
 - ~~[Permitir o cadastro de arduinos](https://github.com/ESEGroup/IssuesMonitoring/issues/110)~~
