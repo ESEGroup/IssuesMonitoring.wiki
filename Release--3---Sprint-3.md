@@ -32,7 +32,7 @@ Revisar código-fonte
 ## Modificações relacionadas à relatórios
 - ~~Revisar mensagens que aparecem de que Não há membros, quando há~~
 - ~~Mudar calendário~~
-- [Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)
+- ~~[Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)~~
 - ~~Mudar as datas mostradas de epoch para data~~
 - ~~Tirar cálculos da view e colocar em common~~
 - ~~Traduzir calendário~~
