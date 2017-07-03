@@ -18,15 +18,15 @@ Revisar código-fonte
 ## ~~RF03 O sistema deve gerar relatórios referentes às condições de ambiente dentro de intervalos de tempo especificados pelo usuário.~~
 - ~~[Analisar os dados das Condições de Ambiente (Web)](https://github.com/ESEGroup/IssuesMonitoring/issues/18)~~
 
-## Modificações relacionadas à gráficos
+## ~~Modificações relacionadas à gráficos~~
 - ~~Arrumar o cálculo da média~~
 - Mudar a maneira como mostra a lista de equipamentos para opção de temperatura. Uma opção deve ser Temperatura Lab e a outra Temperatura Equipamento. Ao clicar em equipamento, deve mostrar um dropdown com os equipamentos do lab.
 - ~~Mostrar nome do equipamento ao invés de id~~
 - ~~Mudar calendário~~
 - ~~[Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)~~
-- Centralizar a div do gráfico
+- ~~Centralizar a div do gráfico~~
 - ~~Mudar as datas mostradas de epoch para data~~
-- Tirar cálculos da view e colocar em common
+- ~~Tirar cálculos da view e colocar em controllers~~
 - ~~Traduzir calendário~~
 
 ## ~~Modificações relacionadas a relatórios~~
