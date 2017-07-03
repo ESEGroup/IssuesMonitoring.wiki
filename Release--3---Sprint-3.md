@@ -6,7 +6,7 @@
 ## Revisão de Documentos (Débora, Silvia)
 - [Atualização e Evolução de Artefatos](https://github.com/ESEGroup/IssuesMonitoring/issues/104)
 - [Atualização e Evolução de Artefatos (2)](https://github.com/ESEGroup/IssuesMonitoring/issues/99)
-- [Evolução de manuais](https://github.com/ESEGroup/IssuesMonitoring/issues/109)
+- ~~[Evolução de manuais](https://github.com/ESEGroup/IssuesMonitoring/issues/109)~~
 
 ## Revisão de Código (Yago)
 Revisar código-fonte
