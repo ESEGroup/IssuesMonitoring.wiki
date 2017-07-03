@@ -20,7 +20,6 @@ Revisar código-fonte
 
 ## ~~Modificações relacionadas à gráficos~~
 - ~~Arrumar o cálculo da média~~
-- Mudar a maneira como mostra a lista de equipamentos para opção de temperatura. Uma opção deve ser Temperatura Lab e a outra Temperatura Equipamento. Ao clicar em equipamento, deve mostrar um dropdown com os equipamentos do lab. (A ser conversado)
 - ~~Mostrar nome do equipamento ao invés de id~~
 - ~~Mudar calendário~~
 - ~~[Colocar data do dia como default](https://github.com/ESEGroup/IssuesMonitoring/issues/107)~~
