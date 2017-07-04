@@ -1,7 +1,7 @@
 # Dívida Técnica
-### [Desenvolver Manuais de Instalação e de Usuário](https://github.com/ESEGroup/IssuesMonitoring/issues/50)
-#### [Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)
-#### [Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)
+### ~~[Desenvolver Manuais de Instalação e de Usuário](https://github.com/ESEGroup/IssuesMonitoring/issues/50)~~
+#### ~~[Modificar template do ISSUES Monitoring](https://github.com/ESEGroup/IssuesMonitoring/issues/45)~~
+#### ~~[Modificações na página ISSUES](https://github.com/ESEGroup/IssuesMonitoring/issues/47)~~
 
 ### Testes
 - ~~Planejamento de Testes~~
