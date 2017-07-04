@@ -20,7 +20,7 @@
 ## RF19 O sistema deve notificar aos usuários autenticados e aos responsáveis pelo laboratório caso seja detectada uma falha de comunicação entre os seus componentes.
 
 - [Falha de comunicação com o servidor (Arduino)](https://github.com/ESEGroup/IssuesMonitoring/issues/49)
-- [Falha de comunicação com o Servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/22)
+- ~~[Falha de comunicação com o Servidor (MyDenox)](https://github.com/ESEGroup/IssuesMonitoring/issues/22)~~
 - ~~[Falha na comunicação com o repositório (Servidor)](https://github.com/ESEGroup/IssuesMonitoring/issues/12)~~
 
 ## RF20 O sistema deve enviar as medidas de ambiente coletadas para o servidor
