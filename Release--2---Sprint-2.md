@@ -11,5 +11,5 @@
 
 # Requisitos
 ## [RF20 - Arduino enviar dados para servidor](https://github.com/ESEGroup/IssuesMonitoring/issues/48)
-## [Registrar dados do arduino no banco de dados](https://github.com/ESEGroup/IssuesMonitoring/issues/26)
+## ~~[Registrar dados do arduino no banco de dados](https://github.com/ESEGroup/IssuesMonitoring/issues/26)~~
 
