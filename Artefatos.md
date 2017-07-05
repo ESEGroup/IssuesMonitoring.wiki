@@ -20,7 +20,7 @@
 
 [Planos de Teste](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/TemplatedePlanejamentodeTestes.docx.pdf)
 
-[Casos de Testes- Testlink](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/Casos%20de%20Testes.pdf)
+[Casos de Testes- Testlink](https://github.com/ESEGroup/IssuesMonitoring/blob/master/artefatos/IM_test_report-2017-07-04.pdf)
 
 
 ### Leituras Adicionais:
