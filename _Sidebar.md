@@ -24,3 +24,4 @@
 * [TestLink do Projeto](https://github.com/ESEGroup/IssuesMonitoring/wiki/TestLink-do-Projeto)
 * [Formatos de Mensagens Enviadas entre Componentes](https://github.com/ESEGroup/IssuesMonitoring/wiki/Formatos-de-Mensagens-Enviadas-entre-Componentes)
 * [Condições Ambientais Usuais](https://github.com/ESEGroup/IssuesMonitoring/wiki/Condi%C3%A7%C3%B5es-Ambientais-Usuais)
+* [Emulador de Arduino](https://github.com/ESEGroup/IssuesMonitoring/wiki/Emulador-de-Arduino) 
