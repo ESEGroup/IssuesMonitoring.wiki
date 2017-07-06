@@ -47,7 +47,7 @@ Dentro dessa pasta, execute, com o interpretador do Python 3:
 
     python3 pseudo_arduino.py [ip-do-servidor/rota] [periodo de envio em segundos] [modo_operacao]
 
-O modo de operação especifica se a sensação térmica do ambiente será alta ou não. Use "errors" para enviar uma sensação térmica constante de 45 graus, ou qualquer outra palavra para enviar uma sensação térmica aleatória.
+O modo de operação especifica se a sensação térmica do ambiente será alta (além dos valores padrão para a zona de conforto) ou não. Use "errors" em caso afirmativo, para enviar uma sensação térmica constante de 45 graus; ou qualquer outra palavra para enviar uma sensação térmica aleatória.
 
 Exemplo de execução:
 
