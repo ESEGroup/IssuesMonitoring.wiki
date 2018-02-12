@@ -1,4 +1,4 @@
-![Issues Monitoring: Taking it to the next level](http://i.imgur.com/QImGGWI.png)
+![Issues Monitoring: Taking it to the next level](https://i.imgur.com/VRPGtS8.png)
 
 # Bem-vindo!
-- O sistema pode ser acessado através da URL: [http://bit.ly/issues-monitoring](http://bit.ly/issues-monitoring)
+- Os Artefatos e o Planejamento de Releases encontram-se listados no menu à direita.
